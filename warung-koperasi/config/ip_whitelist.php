@@ -83,7 +83,6 @@ if (!in_array($client_subnet, $allowed_subnets)) {
             .solution-box h3 { font-size: 14px; margin-bottom: 8px; }
             .solution-box ol { margin-left: 20px; }
             .solution-box li { margin-bottom: 5px; }
-            .contact { 
                 background: #e3f2fd; 
                 padding: 15px; 
                 border-radius: 8px; 
